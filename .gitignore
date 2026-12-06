@@ -1,0 +1,9 @@
+# Nunca subir claves ni herramientas privadas de licencia
+*.pem
+*.key
+firmar_licencia.py
+akme-licencia-PRIVADO/
+.wrangler/
+node_modules/
+.DS_Store
+Thumbs.db
